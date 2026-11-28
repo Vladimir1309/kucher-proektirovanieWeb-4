@@ -1,0 +1,77 @@
+body {
+  background-color: #edeef3;
+  margin: 0;
+}
+
+.kostil {
+  margin-top: 90px;
+}
+
+.hero {
+  background: linear-gradient(to right, #196b78, #138496);
+  height: 295px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0px, 8px, 35px, rgba(0, 0, 0, 0.16);
+}
+
+.heroInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.emojiFinder {
+  color: #ccf8ff;
+  font-size: 75px;
+  font-weight: bold;
+}
+
+.findEmojiBy {
+  color: #ccf8ffc5;
+  font-size: 21px;
+  font-weight: lighter;
+}
+
+.inputPlaceholder {
+  width: 820px;
+  height: 64px;
+  font-size: 24px;
+  padding-left: 32px;
+  margin-top: 64px;
+  border-radius: 4px;
+  border: 1px solid #ced4da;
+}
+
+.allBlocks {
+  display: flex;
+  margin-left: 426px;
+  > div {
+    width: 316px;
+    height: 184px;
+    background-color: #ffffff;
+    margin-top: 80px;
+    margin-right: 19px;
+    border-radius: 4px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.hundredBlock {
+  display: flex;
+  gap: 12px;
+}
+
+.fourBlock {
+  display: flex;
+  gap: 12px;
+}
