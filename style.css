@@ -50,7 +50,12 @@ body {
 
 .allBlocks {
   display: flex;
-  margin-left: 426px;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 70%;
+  margin: auto;
   > div {
     width: 316px;
     height: 184px;
